@@ -1,0 +1,9 @@
+# Hive Energy
+
+> Serviço de energia por assinatura que dá desconto na conta de luz sem trocar de concessionária.
+
+A Hive Energy oferece energia limpa, mais barata, sem instalação, sem investimento e sem fidelidade, regulamentada pela Lei 14.300/22.
+
+## Pages
+
+- [Home](/): Visão geral, simulador de economia, como funciona e contato via WhatsApp.
